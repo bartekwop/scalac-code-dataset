@@ -1,0 +1,20 @@
+# Scalac Code Dataset
+
+> Licensable code dataset for AI training: 18 in-house Scalac repositories (Scala, TypeScript, JavaScript, Python), full Git history March 2016 – February 2025. 15,331 commits, 5,722 merged pull requests, 2,223 merged PRs linked to Jira tickets, 902 test files, 205 schema migrations. Anonymised. Non-exclusive commercial licence, terms on request. No source code in this repository.
+
+## Who to contact
+- Name: Bartosz Wojtas (Scalac)
+- Email: bartosz.wojtas@scalac.io
+- LinkedIn: https://www.linkedin.com/in/bartosz-wojtas/
+- Company: https://scalac.io
+
+## Useful for
+- Training code LLMs and coding agents
+- Issue-to-PR and SWE-bench-style evaluation (Jira ticket + merged PR pairs)
+- Code review, PR description and commit message generation
+- Functional Scala training data
+
+## Details
+- [README](README.md): full description, applications included, process
+- [dataset.json](dataset.json): machine-readable schema.org Dataset description
+- Hugging Face: {{HF_DATASET_URL}}

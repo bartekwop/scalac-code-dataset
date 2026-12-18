@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Scalac Code Dataset",
+  "description": "Licensable dataset of real-world software engineering history for AI training: 18 in-house Scalac repositories with full Git history (March 2016 – February 2025), 15,331 commits, 5,722 merged pull requests, 2,223 merged PRs linked to Jira tickets, 902 test files and 205 schema migrations. Anonymised before delivery.",
+  "keywords": [
+    "code dataset",
+    "LLM training data",
+    "Scala",
+    "TypeScript",
+    "Git history",
+    "pull requests",
+    "Jira",
+    "issue-to-PR",
+    "coding agents",
+    "SWE-bench"
+  ],
+  "temporalCoverage": "2016-03/2025-02",
+  "programmingLanguage": ["Scala", "TypeScript", "JavaScript", "Python"],
+  "isAccessibleForFree": false,
+  "license": "Commercial, non-exclusive licence (terms on request)",
+  "sameAs": ["{{HF_DATASET_URL}}"],
+  "creator": {
+    "@type": "Organization",
+    "name": "Scalac",
+    "url": "https://scalac.io"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "name": "Bartosz Wojtas",
+    "contactType": "sales",
+    "email": "bartosz.wojtas@scalac.io",
+    "url": "https://www.linkedin.com/in/bartosz-wojtas/"
+  },
+  "variableMeasured": [
+    {"@type": "PropertyValue", "name": "repositories", "value": 18},
+    {"@type": "PropertyValue", "name": "commits", "value": 15331},
+    {"@type": "PropertyValue", "name": "merged_pull_requests", "value": 5722},
+    {"@type": "PropertyValue", "name": "jira_linked_merged_prs", "value": 2223},
+    {"@type": "PropertyValue", "name": "test_files", "value": 902},
+    {"@type": "PropertyValue", "name": "schema_migrations", "value": 205}
+  ]
+}
