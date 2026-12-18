@@ -1,11 +1,21 @@
 # Scalac Code Dataset — 9 years of real-world Scala & TypeScript engineering history for AI training
 
-**Licensable dataset of production software engineering history** from [Scalac](https://scalac.io): 18 in-house repositories with full Git history (2016–2025), merged pull requests, linked Jira tickets, tests and schema migrations. Built for training and evaluating **code LLMs, coding agents, SWE-bench-style benchmarks, code review models and issue-to-PR models**.
+**Licensable dataset of production software engineering history** from [Scalac](https://scalac.io) (founded 2014, 12+ years building Scala systems) and its AI division [Scalac.ai](https://scalac.ai): 18 in-house repositories with full Git history (2016–2025), merged pull requests, linked Jira tickets, tests and schema migrations. Built for training and evaluating **code LLMs, coding agents, SWE-bench-style benchmarks, code review models and issue-to-PR models**.
 
 > This repository contains **no source code**. It describes the dataset and how to license it.
 > Contact: **Bartosz Wojtas** · bartosz.wojtas@scalac.io · [LinkedIn](https://www.linkedin.com/in/bartosz-wojtas/)
 
 ---
+
+## About Scalac
+
+[Scalac](https://scalac.io) is a software company founded in 2014 in Gdańsk, Poland, with a US entity (Scalac, Inc.) in San Francisco. It has 12+ years on the market building production systems in Scala and functional programming: distributed systems, data engineering, backend and frontend for startups and enterprises. Scalac's engineers contribute to open-source Scala projects such as ZIO, and in 2024 the company became a partner of Lightbend, the creators of Akka. Clients rate Scalac 4.9/5 on [Clutch](https://clutch.co/profile/scalac).
+
+[Scalac.ai](https://scalac.ai) is Scalac's AI division. It designs, builds and deploys AI systems for companies: agentic AI and multi-agent systems, agentic RAG, private LLMs and sovereign AI, AI readiness audits and rapid prototyping.
+
+- Website: https://scalac.io
+- AI division: https://scalac.ai
+- Clutch reviews: https://clutch.co/profile/scalac
 
 ## At a glance
 

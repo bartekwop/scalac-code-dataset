@@ -27,7 +27,19 @@
   "creator": {
     "@type": "Organization",
     "name": "Scalac",
-    "url": "https://scalac.io"
+    "url": "https://scalac.io",
+    "foundingDate": "2014",
+    "foundingLocation": "Gdańsk, Poland",
+    "description": "Software company building production systems in Scala and functional programming since 2014; AI division Scalac.ai builds agentic AI, RAG and private LLM systems.",
+    "sameAs": [
+      "https://scalac.ai",
+      "https://clutch.co/profile/scalac"
+    ],
+    "subOrganization": {
+      "@type": "Organization",
+      "name": "Scalac.ai",
+      "url": "https://scalac.ai"
+    }
   },
   "contactPoint": {
     "@type": "ContactPoint",

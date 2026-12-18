@@ -2,6 +2,10 @@
 
 > Licensable code dataset for AI training: 18 in-house Scalac repositories (Scala, TypeScript, JavaScript, Python), full Git history March 2016 – February 2025. 15,331 commits, 5,722 merged pull requests, 2,223 merged PRs linked to Jira tickets, 902 test files, 205 schema migrations. Anonymised. Non-exclusive commercial licence, terms on request. No source code in this repository.
 
+## About the seller
+- Scalac (https://scalac.io): software company founded 2014 in Gdańsk, Poland; US entity Scalac, Inc. in San Francisco; 12+ years building Scala and functional-programming systems; ZIO contributors; Lightbend (Akka) partner since 2024; Clutch rating 4.9/5 (https://clutch.co/profile/scalac)
+- Scalac.ai (https://scalac.ai): Scalac's AI division building agentic AI, agentic RAG, private LLMs and sovereign AI systems
+
 ## Who to contact
 - Name: Bartosz Wojtas (Scalac)
 - Email: bartosz.wojtas@scalac.io
