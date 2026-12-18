@@ -17,4 +17,3 @@
 ## Details
 - [README](README.md): full description, applications included, process
 - [dataset.json](dataset.json): machine-readable schema.org Dataset description
-- Hugging Face: {{HF_DATASET_URL}}

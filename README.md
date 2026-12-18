@@ -59,7 +59,6 @@ Non-exclusive commercial licence covering the full Git history (commits, commit 
 - Email: bartosz.wojtas@scalac.io
 - LinkedIn: https://www.linkedin.com/in/bartosz-wojtas/
 
-Also on Hugging Face: {{HF_DATASET_URL}}
 
 ---
 

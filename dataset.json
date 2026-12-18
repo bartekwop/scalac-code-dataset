@@ -16,10 +16,14 @@
     "SWE-bench"
   ],
   "temporalCoverage": "2016-03/2025-02",
-  "programmingLanguage": ["Scala", "TypeScript", "JavaScript", "Python"],
+  "programmingLanguage": [
+    "Scala",
+    "TypeScript",
+    "JavaScript",
+    "Python"
+  ],
   "isAccessibleForFree": false,
   "license": "Commercial, non-exclusive licence (terms on request)",
-  "sameAs": ["{{HF_DATASET_URL}}"],
   "creator": {
     "@type": "Organization",
     "name": "Scalac",
@@ -33,11 +37,35 @@
     "url": "https://www.linkedin.com/in/bartosz-wojtas/"
   },
   "variableMeasured": [
-    {"@type": "PropertyValue", "name": "repositories", "value": 18},
-    {"@type": "PropertyValue", "name": "commits", "value": 15331},
-    {"@type": "PropertyValue", "name": "merged_pull_requests", "value": 5722},
-    {"@type": "PropertyValue", "name": "jira_linked_merged_prs", "value": 2223},
-    {"@type": "PropertyValue", "name": "test_files", "value": 902},
-    {"@type": "PropertyValue", "name": "schema_migrations", "value": 205}
+    {
+      "@type": "PropertyValue",
+      "name": "repositories",
+      "value": 18
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "commits",
+      "value": 15331
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "merged_pull_requests",
+      "value": 5722
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "jira_linked_merged_prs",
+      "value": 2223
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "test_files",
+      "value": 902
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "schema_migrations",
+      "value": 205
+    }
   ]
 }
