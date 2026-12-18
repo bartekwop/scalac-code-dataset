@@ -67,5 +67,9 @@
       "name": "schema_migrations",
       "value": 205
     }
-  ]
+  ],
+  "sameAs": [
+    "https://huggingface.co/datasets/bartekwop/scalac-code-dataset"
+  ],
+  "url": "https://github.com/bartekwop/scalac-code-dataset"
 }

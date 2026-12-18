@@ -1,7 +1,7 @@
 ---
 license: other
 license_name: scalac-commercial-non-exclusive
-license_link: LICENSE
+license_link: https://github.com/bartekwop/scalac-code-dataset
 pretty_name: Scalac Code Dataset (Scala & TypeScript Git history, PRs, Jira)
 language:
   - en
@@ -23,7 +23,6 @@ tags:
   - commercial
 task_categories:
   - text-generation
-  - text2text-generation
 size_categories:
   - 10K<n<100K
 ---
